@@ -1,1 +1,3 @@
 Project Started
+Added login page
+Added registration page
