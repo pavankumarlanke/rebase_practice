@@ -7,3 +7,4 @@ Added logout functionality
 Updated dashboard design
 Fixed registration issue
 Added user profile
+Updated project documentation
