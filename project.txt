@@ -4,3 +4,6 @@ Added registration page
 Added dashboard
 Fixed login issue
 Added logout functionality
+Updated dashboard design
+Fixed registration issue
+930c734 (Fixed registration issue)
