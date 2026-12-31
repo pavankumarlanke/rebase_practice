@@ -3,3 +3,4 @@ Added login page
 Added registration page
 Added dashboard
 Fixed login issue
+Added logout functionality
